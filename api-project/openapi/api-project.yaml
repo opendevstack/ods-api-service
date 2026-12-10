@@ -183,7 +183,7 @@ components:
         excludedComponents:
           uniqueItems: true
           type: array
-          description: If present, the components listed in this array will be excluded from provisioning even if present in the includeComponents list.
+          description: If present, the components listed in this array will be excluded from provisioning even if present in the includedComponents list.
           nullable: true
           items:
             type: string
